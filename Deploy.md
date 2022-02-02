@@ -5,6 +5,8 @@
 ### 배포 순서
 (fabric 설정 전)
 
+aws ec2 ssh 통해 접속
+
 ```bash
 > cd ttl_api
 > git pull origin main
