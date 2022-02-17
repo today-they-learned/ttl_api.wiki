@@ -17,7 +17,7 @@ aws ec2 ssh 통해 접속
 ### 다시 배포 EC2 설정할 경우
 - 보완 그룹(22, 80 포트 설정)
 - `sudo apt update`, `sudo apt upgrade`
-- docker, docker-compose 설치(EC2 환경에 맞추어서 잘..)
+- [docker, docker-compose 설치(EC2 환경에 맞추어서 잘..)](https://hcnam.tistory.com/25)
 - `git clone https://github.com/today-they-learned/ttl_api.git`
 - `.env` 파일 생성
 - `docker-compose up -d --build`
